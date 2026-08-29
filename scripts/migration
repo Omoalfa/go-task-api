@@ -1,0 +1,5 @@
+~/go/bin/migrate -source "file://migrations" -database "postgres://{username}:{password}@localhost:5432/task?sslmode=disable" up
+~/go/bin/migrate -source "file://migrations" -database "postgres://{username}:{password}@localhost:5432/task?sslmode=disable" down
+
+create migration:
+~/go/bin/migrate create -dir migrations -ext sql {name}

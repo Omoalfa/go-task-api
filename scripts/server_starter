@@ -1,0 +1,1 @@
+PORT=8080 DATABASE_URL="postgres://{user}:{password}@localhost:5432/task" JWT_SECRET=secret go run ./cmd/server
